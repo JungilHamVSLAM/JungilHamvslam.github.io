@@ -16,7 +16,7 @@ footer_text:
 keywords: robotics, computer vision, space  # add your own keywords or leave empty
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: orbit-mark.svg  # minimal orbit symbol
+icon: trajectory-mark.svg  # minimal path and landmarks
 
 url: https://jungilham.com # the base hostname & protocol for your site
 baseurl:  # the subpath of your site, e.g. /blog/
