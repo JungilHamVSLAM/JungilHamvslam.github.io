@@ -9,7 +9,7 @@
             {%- assign poster_path = entry.preview | prepend: '/assets/img/publication_preview/' -%}
             <figure>
               <video class="preview publication-video z-depth-1 rounded"
-                width="960" height="540"
+                width="960" height="540" style="height: auto;"
                 poster="{{ poster_path | relative_url }}"
                 data-src="{{ video_path | relative_url }}"
                 muted loop playsinline controls preload="none"
