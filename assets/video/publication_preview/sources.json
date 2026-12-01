@@ -6,16 +6,22 @@
   "format": "H.264 MP4, 30 fps, no audio",
   "videos": [
     {
+      "file": "world-camera-neither.mp4",
+      "source": "Author-provided research video",
+      "start_seconds": 4,
+      "duration_seconds": 13
+    },
+    {
       "file": "sfslam2026.mp4",
       "source": "https://sf-slam.github.io/videos/teaser.mp4",
       "start_seconds": 0,
       "duration_seconds": 21.0
     },
     {
-      "file": "srw2026.mp4",
+      "file": "srw2026-rotation.mp4",
       "source": "https://www.youtube.com/watch?v=YvrE_u011QY",
       "start_seconds": 15.3,
-      "duration_seconds": 17.267
+      "duration_seconds": 6.5
     },
     {
       "file": "dtor.mp4",
